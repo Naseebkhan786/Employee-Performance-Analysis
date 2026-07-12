@@ -99,7 +99,5 @@ Employee-Performance-Analysis/
 **Naseeb Khan**
 
 LinkedIn:
-(Add Your LinkedIn URL)
+(https://www.linkedin.com/in/naseeb-khan-nk70848/)
 
-GitHub:
-(Add Your GitHub URL)
